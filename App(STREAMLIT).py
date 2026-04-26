@@ -1,6 +1,6 @@
 """
-app.py — VISAGE Streamlit App
-Run: /opt/homebrew/bin/python3.11 -m streamlit run app.py
+streamlit version of opsis ( still in making )
+the calculation for this version is not accurate right now , working on it still
 """
 
 import streamlit as st
